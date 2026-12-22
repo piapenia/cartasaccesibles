@@ -1,354 +1,369 @@
-<?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE html>
-
-<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<html lang="es" data-font-size="1">
 <head>
-  <meta charset="utf-8"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Carta Kluppelberg Accesible</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Menú accesible de Kluppelberg organizado por secciones con navegación por encabezados.">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("ca-contrast") === "high") {
+          document.documentElement.setAttribute("data-contrast", "high");
+        }
+        var size = parseInt(localStorage.getItem("ca-font-size"), 10);
+        if (size >= 1 && size <= 4) {
+          document.documentElement.setAttribute("data-font-size", String(size));
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-<p> "¡Bienvenido al menú accesible navega por las diferentes secciones como la cafetería, hamburguesas y bebidas deslizando tu dedo hacia abajo para moverte entre los encabezados (esta opción se configura entrando al menú de talkback dibujando una l en la pantalla, clikeando en navegación encavesados). Luego, deslizando de arriba hacia abajo navega por los encabezados y  izquierda a derecha, podrás explorar los productos y encontrar una breve descripción y el precio de cada uno. También enlaces rápidos para navegar"
-</p>
-<p>
-<a href="https://api.whatsapp.com/send?phone=2915770700">Escribinos al whatsapp</a>
-<br>
-</p>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
-<h1 id="sec">Secciones</h1>
-<ul style="list-style: none;">
-<li><a href="#caf">CAFETERÍA</a></li>
-<li><a href="#esp">ESPECIALIDADES</a></li>
-<li><a href="#san">SÁNDWICHES</a></li>
-<li><a href="#pp">PARA PICAR</a></li>
-<li><a href="#ens">ENSALADAS</a></li>
-<li><a href="#ham">HAMBURGUESAS DE CARNE</a></li>
-<li><a href="#hamv">HAMBURGUESAS VEGETARIANAS</a></li>
-<li><a href="#piz">PIZZAS</a></li>
-<li><a href="#npl">NUESTROS PLATOS</a></li>
-<li><a href="#npo">NUESTROS POSTRES</a></li>
-<li><a href="#bsa">BEBIDAS SIN ALCOHOL</a></li>
-<li><a href="#bca">BEBIDAS CON ALCOHOL</a></li>
-<li><a href="#bd">BEBIDAS DESTILADAS</a></li>
-<li><a href="#bt">BEBIDAS TIRADAS</a></li>
-<li><a href="#cst">CERVEZAS SIN TACC</a></li>
-<li><a href="#cat">CERVEZAS ARTESANALES TIRADAS</a></li>
-<li><a href="#ceb">CERVEZA EN BOTELLA</a></li>
-<li><a href="#vb">VINOS BLANCOS</a></li>
-<li><a href="#vt"> VINOS TINTOS </a></li>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="breadcrumb-link" href="../">← Volver a Cartas Accesibles</a>
+      <h1 class="site-title">Carta accesible de Kluppelberg</h1>
+      <p class="site-subtitle">Menú organizado por secciones con navegación rápida por encabezados.</p>
 
+      <section class="a11y-toolbar" aria-label="Opciones de accesibilidad">
+        <span class="a11y-toolbar__label" id="a11y-label">Accesibilidad:</span>
 
+        <div class="a11y-group" role="group" aria-label="Contraste visual">
+          <button type="button" class="a11y-btn" id="toggle-contrast" aria-pressed="false">Alto contraste</button>
+        </div>
 
+        <div class="a11y-group" role="group" aria-label="Tamaño de letra">
+          <button type="button" class="a11y-btn" id="font-decrease" aria-label="Disminuir tamaño de letra">A−</button>
+          <button type="button" class="a11y-btn" id="font-reset" aria-label="Restablecer tamaño de letra normal">A</button>
+          <button type="button" class="a11y-btn" id="font-increase" aria-label="Aumentar tamaño de letra">A+</button>
+          <span class="a11y-size-badge" id="font-size-label" aria-hidden="true">Tamaño: Normal (100%)</span>
+        </div>
 
-</ul>  
+        <div id="a11y-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+      </section>
+    </header>
 
-<h2 id="caf"> CAFETERÍA </h2>
-<a href="#sec">volver</a>
+    <main id="contenido" tabindex="-1">
+      <section class="card" aria-labelledby="bienvenida-titulo">
+        <h2 id="bienvenida-titulo">Cómo navegar esta carta</h2>
+        <div class="help-note">
+          <p>¡Bienvenido al menú accesible! Navegá por las diferentes secciones como cafetería, hamburguesas y bebidas deslizando tu dedo hacia abajo para moverte entre los encabezados (esta opción se configura entrando al menú de TalkBack dibujando una L en la pantalla y tocando en navegación por encabezados). Luego, deslizando de arriba hacia abajo navegás por los encabezados y, de izquierda a derecha, podrás explorar los productos y encontrar una breve descripción y el precio de cada uno. También contás con enlaces rápidos para navegar.</p>
+        </div>
+        <div class="action-row">
+          <a class="btn-primary" href="https://api.whatsapp.com/send?phone=2915770700">Escribinos al WhatsApp de Kluppelberg</a>
+        </div>
+      </section>
 
-<p> te 400 pesos
-</p><p>
-Café Ristretto 400 pesos
-</p><p>
-café 400 pesos
-</p><p>
-café americano 450 pesos
-</p><p>
-Café doble 520 pesos
-</p><p>
-Café con leche 580 pesos
-</p><p>
-Café irlandés 750 pesos
-</p><p>
-Café mocha 700 pesos 
-</p><p>
-Capuchino 750 pesos
-</p><p>
-Latte Macchiato 750 pesos
-</p><p>
-submarino 750 pesos
-</p><p>
-media luna 150 pesos 
-</p>
+      <nav class="card section-nav" aria-labelledby="sec">
+        <h2 id="sec">Secciones</h2>
+        <ul>
+          <li><a href="#caf">CAFETERÍA</a></li>
+          <li><a href="#esp">ESPECIALIDADES</a></li>
+          <li><a href="#san">SÁNDWICHES</a></li>
+          <li><a href="#pp">PARA PICAR</a></li>
+          <li><a href="#ens">ENSALADAS</a></li>
+          <li><a href="#ham">HAMBURGUESAS DE CARNE</a></li>
+          <li><a href="#hamv">HAMBURGUESAS VEGETARIANAS</a></li>
+          <li><a href="#piz">PIZZAS</a></li>
+          <li><a href="#npl">NUESTROS PLATOS</a></li>
+          <li><a href="#npo">NUESTROS POSTRES</a></li>
+          <li><a href="#bsa">BEBIDAS SIN ALCOHOL</a></li>
+          <li><a href="#bca">BEBIDAS CON ALCOHOL</a></li>
+          <li><a href="#bd">BEBIDAS DESTILADAS</a></li>
+          <li><a href="#bt">BEBIDAS TIRADAS</a></li>
+          <li><a href="#cst">CERVEZAS SIN TACC</a></li>
+          <li><a href="#cat">CERVEZAS ARTESANALES TIRADAS</a></li>
+          <li><a href="#ceb">CERVEZA EN BOTELLA</a></li>
+          <li><a href="#vb">VINOS BLANCOS</a></li>
+          <li><a href="#vt">VINOS TINTOS</a></li>
+        </ul>
+      </nav>
 
-<h2 id="esp"> ESPECIALIDADES </h2> 
-<a href="#sec">volver</a>
+      <section class="card" aria-labelledby="caf">
+        <div class="menu-section-header">
+          <h2 id="caf">CAFETERÍA</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>te 400 pesos</p>
+          <p>Café Ristretto 400 pesos</p>
+          <p>café 400 pesos</p>
+          <p>café americano 450 pesos</p>
+          <p>Café doble 520 pesos</p>
+          <p>Café con leche 580 pesos</p>
+          <p>Café irlandés 750 pesos</p>
+          <p>Café mocha 700 pesos</p>
+          <p>Capuchino 750 pesos</p>
+          <p>Latte Macchiato 750 pesos</p>
+          <p>submarino 750 pesos</p>
+          <p>media luna 150 pesos</p>
+        </div>
+      </section>
 
-<p> Café Colombia Sierra Nevada 480 pesos
-</p>
-<p>
-Café Colombia Sierra Nevada doble 600 pesos 
-</p>
-<p>
-adicional crema 120 pesos </p>
+      <section class="card" aria-labelledby="esp">
+        <div class="menu-section-header">
+          <h2 id="esp">ESPECIALIDADES</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>Café Colombia Sierra Nevada 480 pesos</p>
+          <p>Café Colombia Sierra Nevada doble 600 pesos</p>
+          <p>adicional crema 120 pesos</p>
+        </div>
+      </section>
 
-<p>
-<h2 id="san"> SÁNDWICHES</h2>
-<a href="#sec">volver</a>
+      <section class="card" aria-labelledby="san">
+        <div class="menu-section-header">
+          <h2 id="san">SÁNDWICHES</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>Árabe de jamón cocido y queso 950 pesos</p>
+          <p>árabe de jamón crudo y queso 1050 pesos</p>
+          <p>árabe de primavera y cocido 1180 pesos</p>
+          <p>Emparedado de blanco de pollo con lechuga, tomate huevo y salsa tártara 1400 pesos</p>
+        </div>
+      </section>
 
-<p>
-Árabe de jamón cocido y queso 950 pesos
-</p>
-<p>
-árabe de jamón crudo y queso 1050 pesos
-</p>
- <p>árabe de primavera y cocido 1180 pesos
-</p>>
-Emparedado de blanco de pollo con lechuga, tomate huevo y salsa tártara 1400 pesos
-</p>
+      <section class="card" aria-labelledby="pp">
+        <div class="menu-section-header">
+          <h2 id="pp">PARA PICAR</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>cornalitos 1250 pesos<br>son pecesitos rebozados y fritos.</p>
+          <p>Langostinos Rebozados y fritos 2980 pesos</p>
+          <p>Rabas 2980 pesos<br>anillas de calamar rebozadas y fritas.</p>
+          <p>picada para 2 o 3 3150 pesos<br>variedades de salamines y de quesos saborizados, aceitunas, nachos con dips del día, vinagreta de berengenas, papas bastón fritas.</p>
+          <p>Nuggets de Pollo 1180 pesos<br>trozos de pollo seleccionados, trozados, rebozados y fritos</p>
+          <p>Bastoncitos de Muzzarella Rebozados y fritos 1180 pesos</p>
+          <p>Aros de Cebolla 1150 pesos<br>cebollas cortadas transversalmente en forma de anillo, rebozados en harina con algo de levadura y fritos.</p>
+          <p>papas bastón fritas 980 pesos</p>
+          <p>papas fritas a la provenzal 1280 pesos<br>papas baston en salsa de aceite, ajo y perejil</p>
+          <p>Papas Arde Satán 1550 pesos<br>papas bastón con salsa picante, cheddar y verdeo</p>
+          <p>Papas kluppelberg 1550 pesos<br>papas bastón con cheddar, panceta y verdeo</p>
+          <p>salchipapas 1550 pesos<br>salchichas salteadas, mayonesa, kétchup, huevo frito.</p>
+          <p>Ribs de cerdo 1580 pesos<br>pechito de cerdo a la barbacoa con papines asados y papas fritas</p>
+        </div>
+      </section>
 
-<h2 id="pp"> PARA PICAR</h2>
-<a href="#sec">volver</a>
+      <section class="card" aria-labelledby="ens">
+        <div class="menu-section-header">
+          <h2 id="ens">ENSALADAS</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>mixta 1100 pesos<br>Tomate, lechuga, cebolla, aceituna negra (opcional).</p>
+          <p>César 1250 pesos<br>Lechuga, crotones, panceta o pollo (opcional), queso en hebras y aderezo césar.</p>
+          <p>Vegetariana 1380 pesos<br>Mix de hojas verdes, berenjenas, zucchini grillados, tomate cherry, zanahoria rallada, palta.</p>
+          <p>nueces y queso azul 1400 pesos<br>Lechuga, rúcula, cuartos de huevos, queso azul, nueces picadas o caramelizadas, pera y manzanas asadas.</p>
+          <p>primavera a la mostaza y miel 1480 pesos<br>Pollo, mix de hojas verdes tomates cherry, cebolla caramelizada, champignones, aderezo de mostaza y miel, sésamo, queso en cubos.</p>
+        </div>
+      </section>
 
-<p>
-cornalitos 1250 pesos
-</p>
-son pecesitos rebozados y fritos.
-</p>
-<p>
-Langostinos Rebozados y fritos 2980 pesos
-</p>
-<p>
-Rabas 2980 pesos 
-<br>
-anillas de calamar rebozadas y fritas.
-</p>
-<p>
-picada para 2 o 3 3150 pesos
-variedades de salamines y de quesos saborizados, aceitunas, nachos con dips del día, vinagreta de berengenas, papas bastón fritas.
-</p>
-<p>
-Nuggets de Pollo 1180 pesos
-<br>
-trozos de pollo seleccionados, trozados, rebozados y fritos
-</p>
-<p>
-Bastoncitos de Muzzarella Rebozados y fritos 1180 pesos
-</p>
-<p>
- Aros de Cebolla 1150 pesos 
-cebollas cortadas transversalmente en forma de anillo, rebozados en harina con algo de levadura y fritos.
-</p>
-<p>
-papas bastón fritas 980 pesos
-</p>
-<p>
-papas fritas a la provenzal 1280 pesos
-<br>
-papas baston en salsa de aceite, ajo y perejil
-</p>
-<p> Papas Arde Satán 1550 pesos
-<br>
-papas bastón con salsa picante, cheddar y verdeo
-</p>
-<p> Papas kluppelberg 1550 pesos
-<br>
-papas bastón con cheddar, panceta y verdeo
-</p><p>
-salchipapas 1550 pesos
-<br>
-salchichas salteadas, mayonesa, kétchup, huevo frito.
-</p>
-<p>
-Ribs de cerdo 1580 pesos
-<br>
-pechito de cerdo a la barbacoa con papines asados y papas fritas
-</p>
+      <section class="card" aria-labelledby="ham">
+        <div class="menu-section-header">
+          <h2 id="ham">HAMBURGUESAS DE CARNE</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>somerset 1380 pesos<br>medallón blend de carnes vacunas y cerdo, con cheddar en Pan de Papa. Acompañadas de Papas Bastón.</p>
+          <p>cheddarola 1480 pesos<br>medallón blend de carnes vacunas y cerdo, doble de cheddar y cebolla crispy en Pan de Papa. Acompañadas de Papas Bastón.</p>
+          <p>clásica 1580 pesos<br>medallón blend de carnes vacunas y cerdo, jamón, muzzarella, lechuga y tomate en Pan de Papa. Acompañadas de Papas Bastón.</p>
+          <p>la putin 1650 pesos<br>medallón blend de carnes vacunas y cerdo, con cheddar, lechuga, tomate cebolla cruda y salsa picante en Pan de Papa. Acompañadas de Papas Bastón.</p>
+          <p>la pitufa 1650 pesos<br>medallón blend de carnes vacunas y cerdo, queso azul, hongos, morrones asado, tomates secos, albahaca, alioli en Pan de Papa. Acompañadas de Papas Bastón.</p>
+          <p>chori Guesa Kluppelberg 1780 pesos<br>doble medallón blend de carnes de cerdo maceradas en chimichurri casero, con salsa criolla y huevos frito en Pan de Papa. Acompañadas de Papas Bastón. No apta para cardíacos.</p>
+        </div>
+      </section>
 
-<h2 id="ens"> ENSALADAS</h2>
-<a href="#sec">volver</a>
+      <section class="card" aria-labelledby="hamv">
+        <div class="menu-section-header">
+          <h2 id="hamv">HAMBURGUESAS VEGETARIANAS</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>Vegetariana De Mijo 1680 pesos<br>doble medallón con mijo, vegetales salteados, choclo, chía, pan rallado, mix de especias, cebolla cruda, rúcula, guacamole y tomates disecados en Pan de Papa. Acompañada de Papas Bastón.</p>
+          <p>Vegetariana Ultra verde 1680 pesos<br>doble medallón con arvejas, acelga, puerro, cebolla, arroz integral, chía, pan rallado, especias, cebolla cruda, rúcula, guacamole y tomates disecados en Pan de Papa. Acompañada de papas bastón.</p>
+          <p>La Gorda Sana 1980 pesos<br>triple medallón vegetariano, con cebolla cruda, rúcula, hongos, berenjenas, tomates disecados, morrones asados en Pan de Papa. Acompañada de Papas Bastón.</p>
+          <p>Adicional Medallón 330 pesos</p>
+        </div>
+      </section>
 
-<p>
-mixta 1100 pesos
-<br>
-Tomate, lechuga, cebolla, aceituna negra (opcional).
-</p>
-<p>
-César 1250 pesos
-<br>
-Lechuga, crotones, panceta o pollo (opcional), queso en hebras y aderezo césar.
-</p>
-<p>
-Vegetariana 1380 pesos
-<br>
-Mix de hojas verdes, berenjenas, zucchini grillados, tomate cherry, zanahoria rallada, palta.
-</p>
-<p>
-nueces y queso azul 1400 pesos
-<br>
-Lechuga, rúcula, cuartos de huevos, queso azul, nueces picadas o caramelizadas, pera y manzanas asadas.
-</p>
-<p>
-primavera  a la mostaza y miel 1480 pesos
-<br>
-Pollo, mix de hojas verdes tomates cherry, cebolla caramelizada, champignones, aderezo de mostaza y miel, sésamo, queso en cubos.
-</p>
-<br>
+      <section class="card" aria-labelledby="piz">
+        <div class="menu-section-header">
+          <h2 id="piz">PIZZAS</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>Muzzarella 2150 pesos<br>salsa, muzzarella</p>
+          <p>Jamón y Muzzarella 2250 pesos<br>salsa, muzzarella, jamón cocido</p>
+          <p>Napolitana 2350 pesos<br>salsa, muzzarella, rodaja de tomates, ajo</p>
+          <p>Capresse 2450 pesos<br>salsa, tomate, albahaca, muzzarella, aceitunas verdes o negra</p>
+          <p>De Queso Azul 2580 pesos<br>salsa, muzzarella, queso azul</p>
+          <p>Crudo y Rúcula 2680 pesos<br>muzzarella, rúcula, jamón crudo, queso en hebras</p>
+          <p>Crudo y Huevo frito 2680 pesos<br>muzzarella, jamón crudo, huevo frito</p>
+          <p>Bombástica 2850 pesos<br>muzzarella, queso azul, panceta, nueces</p>
+        </div>
+      </section>
 
-<h2 id="ham"> HAMBURGUESAS DE CARNE </h2>
-<a href="#sec">volver</a>
+      <section class="card" aria-labelledby="npl">
+        <div class="menu-section-header">
+          <h2 id="npl">NUESTROS PLATOS</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>Pollo grillé aromatizado con aceite de ajo y finas hierbas a la plancha con papas bastón o ensalada 1650 pesos</p>
+          <p>Suprema de Pollo Rellena con espinaca y verduras asadas 1750 pesos</p>
+          <p>Canelones de verdura con salsa filetto 1850 pesos</p>
+          <p>Lasagna de Carne, Jamon y Queso 1850 pesos</p>
+          <p>Sorrentinos de rúcula y jamón crudo en salsa rosa 1850 pesos</p>
+        </div>
+      </section>
 
-<p>
-somerset 1380 pesos
-<br>
-medallón blend de carnes vacunas y cerdo, con cheddar en Pan de Papa. Acompañadas de Papas Bastón.
-<p>
-cheddarola 1480 pesos
-<br>
-medallón blend de carnes vacunas y cerdo, doble de cheddar y cebolla crispy en Pan de Papa. Acompañadas de Papas Bastón.
-</p>
-<p>
-clásica 1580 pesos
-<br>
-medallón blend de carnes vacunas y cerdo, jamón, muzzarella, lechuga y tomate en Pan de Papa. Acompañadas de Papas Bastón.</p> 
-<p>
-la putin 1650 pesos
-<br>
-medallón blend de carnes vacunas y cerdo, con cheddar, lechuga, tomate cebolla cruda y salsa picante en Pan de Papa. Acompañadas de Papas Bastón. </p>
-<p> la pitufa 1650 pesos
-<br>
-medallón blend de carnes vacunas y cerdo, queso azul, hongos, morrones asado, tomates secos, albahaca, alioli  en Pan de Papa. Acompañadas de Papas Bastón.
-</p>
-<p>
-chori Guesa Kluppelberg1780 pesos
-<br>
-doble medallón blend de carnes de cerdo maceradas en chimichurri casero, con salsa criolla y huevos frito en Pan de Papa. Acompañadas de Papas Bastón. No apta para cardíacos.
-</p>
+      <section class="card" aria-labelledby="npo">
+        <div class="menu-section-header">
+          <h2 id="npo">NUESTROS POSTRES</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p class="menu-notice">CONSULTAR DISPONIBILIDAD</p>
+          <p>Selva Negra 850 pesos</p>
+          <p>Lemon Pie 850 pesos</p>
+          <p>Tiramisú 850 pesos</p>
+          <p>Choco Oreo 850 pesos</p>
+          <p>Choco Torta 850 pesos</p>
+          <p>Cheesecake 850 pesos</p>
+          <p>Brownie 850 pesos</p>
+        </div>
+      </section>
 
-<h2 id="hamv"> HAMBURGUESAS VEGETARIANAS </h2>
-<a href="#sec">volver</a>
+      <section class="card" aria-labelledby="bsa">
+        <div class="menu-section-header">
+          <h2 id="bsa">BEBIDAS SIN ALCOHOL</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
+        <div class="menu-items">
+          <p>agua sin gas 600 ml 400 pesos</p>
+          <p>agua con gas 600 ml 400 pesos</p>
+          <p>agua saborizada 600 ml 500 pesos</p>
+          <p>coca cola/sprite/fanta 500 ml 500 pesos</p>
+        </div>
+      </section>
 
-<p>Vegetariana De Mijo 1680 pesos 
-<br>
-doble medallón con mijo, vegetales salteados, choclo, chía, pan rallado, mix de especias, cebolla cruda, rúcula, guacamole y tomates disecados en Pan de Papa. Acompañada de Papas Bastón .</p>
-<p> Vegetariana Ultra verde 1680 pesos
-<br>
-doble medallón con arvejas, acelga, puerro, cebolla, arroz integral, chía, pan rallado, especias, cebolla cruda, rúcula, guacamole y tomates disecados en Pan de Papa. Acompañada de papas bastón. </p>
-<p> La Gorda Sana 1980 pesos
-<br>
-triple medallón vegetariano, con cebolla cruda, rúcula, hongos, berenjenas, tomates disecados, morrones asados en Pan de Papa. Acompañada de Papas Bastón. </p>
-<p> Adicional Medallón 330 pesos </p>
+      <section class="card" aria-labelledby="bca">
+        <div class="menu-section-header">
+          <h2 id="bca">BEBIDAS CON ALCOHOL</h2>
+          <a class="back-link" href="#sec">↑ Volver a secciones</a>
+        </div>
 
-<h2 id="piz"> PIZZAS </h2>
-<a href="#sec">volver</a>
+        <section aria-labelledby="bd">
+          <div class="menu-section-header">
+            <h3 id="bd">BEBIDAS DESTILADAS</h3>
+            <a class="back-link" href="#sec">↑ Volver a secciones</a>
+          </div>
+          <div class="menu-items">
+            <p>Gin Gordon's 620 pesos</p>
+            <p>Jameson 900 pesos</p>
+            <p>Jameson Black Barrel 1050 pesos</p>
+            <p>Johnnie Walker Etiqueta Roja 1050 pesos</p>
+            <p>Jack Daniel's 1400 pesos</p>
+            <p>Jim Beam 1400 pesos</p>
+            <p>The Famous Grouse 1450 pesos</p>
+            <p>Johnnie Walker Etiqueta Negra 1580 pesos</p>
+          </div>
+        </section>
 
-<p> Muzzarella 2150 pesos 
-<br>
-salsa, muzzarella</p>
-<p> Jamón y Muzzarella 2250 pesos 
-<br>
-salsa, muzzarella, jamón cocido</p>
-<p> Napolitana 2350 pesos
-<br>
-salsa, muzzarella, rodaja de tomates, ajo </p>
-<p> Capresse 2450 pesos
-<br>
-salsa, tomate, albahaca, muzzarella, aceitunas verdes o negra </p>
-<p>De Queso Azul 2580 pesos
-<br>
-salsa, muzzarella, queso azul </p>
-<p> Crudo y Rúcula 2680 pesos 
-<br>
-muzzarella, rúcula, jamón crudo, queso en hebras </p>
-<p> Crudo y Huevo frito 2680 pesos
-<br>
-muzzarella, jamón crudo, huevo frito</p>
-<p> Bombástica 2850 pesos 
-<br>
-muzzarella, queso azul, panceta, nueces</p>
+        <section aria-labelledby="bt">
+          <div class="menu-section-header">
+            <h3 id="bt">BEBIDAS TIRADAS</h3>
+            <a class="back-link" href="#sec">↑ Volver a secciones</a>
+          </div>
+          <div class="menu-items">
+            <p>Sidra 680 pesos</p>
+            <p>Gin Tonic 950 pesos</p>
+            <p>Fernet con Coca 950 pesos</p>
+          </div>
+        </section>
 
-<h2 id="npl"> NUESTROS PLATOS </h2>
-<a href="#sec">volver</a>
+        <section aria-labelledby="cst">
+          <div class="menu-section-header">
+            <h3 id="cst">CERVEZAS SIN TACC</h3>
+            <a class="back-link" href="#sec">↑ Volver a secciones</a>
+          </div>
+          <div class="menu-items">
+            <p>Straus 770 pesos<br>Rubia, Apa, Roja, Negra</p>
+            <p>Linz 750 pesos<br>Pale, Red</p>
+          </div>
+        </section>
 
-<p> Pollo grillé aromatizado con aceite de ajo y finas hierbas a la plancha con papas bastón o ensalada 1650 pesos
-</p>
-<p> Suprema de Pollo Rellena con espinaca y verduras asadas 1750 pesos </p>
-<p> Canelones de verdura con salsa filetto 1850 pesos </p>
-<p> Lasagna de Carne, Jamon y Queso 1850 pesos </p>
-<p> Sorrentinos de rúcula y jamón crudo en salsa rosa 1850 pesos </p>
+        <section aria-labelledby="cat">
+          <div class="menu-section-header">
+            <h3 id="cat">CERVEZAS ARTESANALES TIRADAS</h3>
+            <a class="back-link" href="#sec">↑ Volver a secciones</a>
+          </div>
+          <div class="menu-items">
+            <p>media pinta 450 pesos</p>
+            <p>pinta 800 pesos</p>
+            <p>Pinta Lupulada 850 pesos</p>
+            <p>Recarga Litro 1300 pesos</p>
+            <p>Envase PET 100 pesos</p>
+          </div>
+        </section>
 
-<h2 id="npo"> NUESTROS POSTRES </h2>
-<a href="#sec">volver</a>
+        <section aria-labelledby="ceb">
+          <div class="menu-section-header">
+            <h3 id="ceb">CERVEZA EN BOTELLA</h3>
+            <a class="back-link" href="#sec">↑ Volver a secciones</a>
+          </div>
+          <div class="menu-items">
+            <p>Imperial Lager 710 ml 1400 pesos</p>
+            <p>Imperial IPA 1000 ml 1550 pesos</p>
+            <p>Heineken 1000 ml 1800 pesos</p>
+          </div>
+        </section>
 
-<p> CONSULTAR DISPONIBILIDAD </p>
-<p> Selva Negra 850 pesos
-</p>
-<p> Lemon Pie 850 pesos </p>
-<p> Tiramisú 850 pesos </p>
-<p> Choco Oreo 850 pesos </p>
-<p> Choco Torta 850 pesos </p>
-<p> Cheesecake 850 pesos </p>
-<p> Brownie 850 pesos </p>
+        <section aria-labelledby="vb">
+          <div class="menu-section-header">
+            <h3 id="vb">VINOS BLANCOS</h3>
+            <a class="back-link" href="#sec">↑ Volver a secciones</a>
+          </div>
+          <div class="menu-items">
+            <p>Bodega Norton: Cosecha Tardía Blanco Dulce 1650 pesos</p>
+            <p>Bodega etchart: Etchart Privado Torrontes 1450 pesos</p>
+            <p>Viña las perdices: Las Perdices Sauvignon Blanc 1850 pesos</p>
+            <p>Partridge chardonnay 1850 pesos</p>
+            <p>Bodega Don Bosco: Otro Loco Mas Malbec 1550 pesos</p>
+          </div>
+        </section>
 
-<h2 id="bsa"> BEBIDAS SIN ALCOHOL </h2>
-<a href="#sec">volver</a>
+        <section aria-labelledby="vt">
+          <div class="menu-section-header">
+            <h3 id="vt">VINOS TINTOS</h3>
+            <a class="back-link" href="#sec">↑ Volver a secciones</a>
+          </div>
+          <div class="menu-items">
+            <p>BODEGA CASA LA PRIMAVERA: Sin Palabras Cabernet Sauvignon 1410 pesos</p>
+            <p>Sin Palabras Reserva 1580 pesos</p>
+            <p>BODEGA GENARO CACASE: Algarrobo Grande Tannat 970 pesos</p>
+          </div>
+        </section>
+      </section>
+    </main>
 
-<p> agua sin gas 600 ml 400 pesos </p>
-<p> agua con gas 600 ml 400 pesos</p>
-<p> agua saborizada 600 ml 500 pesos </p>
-<p> coca cola/sprite/fanta 500 ml 500 pesos </p>
+    <footer class="site-footer" aria-labelledby="contacto-titulo">
+      <h2 id="contacto-titulo">Contacto</h2>
+      <p>Cartas Accesibles — María Pía Peña</p>
+      <ul class="footer-links">
+        <li><a href="https://wa.me/+5492915006353">Contactate por WhatsApp</a></li>
+        <li><a href="mailto:mariapiapenafoissac@gmail.com">Contactate por email</a></li>
+      </ul>
+    </footer>
+  </div>
 
-<h2 id="bca"> BEBIDAS CON ALCOHOL </h2>
-
-<h3 id="bd"> BEBIDAS DESTILADAS </h3>
-<a href="#sec">volver</a>
-<p> Gin Gordon's 620 pesos </p>
-<p> Jameson 900 pesos </p>
-<p> Jameson Black Barrel 1050 pesos</p>
-<p> Johnnie Walker Etiqueta Roja 1050 pesos </p>
-<p> Jack Daniel's 1400 pesos </p> 
-<p> Jim Beam 1400 pesos </p>
-<p> The Famous Grouse 1450 pesos </p>
-<p> Johnnie Walker Etiqueta Negra 1580 pesos </p>
-
-
-<h3 id="bt"> BEBIDAS TIRADAS </h3>
-<a href="#sec">volver</a>
-<p> Sidra 680 pesos </p>
-<p> Gin Tonic 950 pesos </p>
-<p> Fernet con Coca 950 pesos </p>
-
-<h3 id="cst"> CERVEZAS SIN TACC </h3>
-<a href="#sec">volver</a>
-<p> Straus 770 pesos
-<br>
-Rubia, Apa, Roja, Negra </p>
-<p> Linz 750 pesos 
-<br>
-Pale, Red </p>
-
-<h3 id="cat"> CERVEZAS ARTESANALES TIRADAS </h3>
-<a href="#sec">volver</a>
-<p> media pinta 450 pesos </p>
-<p> pinta 800 pesos </p>
-<p> Pinta Lupulada 850 pesos </p>
-<p> Recarga Litro 1300 pesos </p>
-<p> Envase PET 100 pesos </p>
-
-<h3 id="ceb"> CERVEZA EN BOTELLA </h3>
-<a href="#sec">volver</a>
-<p> Imperial Lager 710 ml 1400 pesos </p>
-<p> Imperial IPA 1000 ml 1550 pesos </p>
-<p> Heineken 1000 ml 1800 pesos </p>
-
-<h3 id="vb"> VINOS BLANCOS </h3>
-<a href="#sec">volver</a>
-<p>Bodega  Norton: Cosecha Tardía Blanco Dulce 1650 pesos </p>
-<p> Bodega etchart: Etchart Privado Torrontes 1450 pesos </p>
-<p> Viña las perdices:  Las Perdices Sauvignon Blanc  1850 pesos </p>
-<p> Partridge chardonnay 1850 pesos </p>
-<p>Bodega Don Bosco: Otro Loco Mas Malbec 1550 pesos </p>
-
-<h3 id="vt"> VINOS TINTOS </h3>
-<a href="#sec">volver</a>
-<p> BODEGA CASA LA PRIMAVERA:  Sin Palabras Cabernet Sauvignon 1410 pesos </p>
-<p> Sin Palabras Reserva 1580 pesos </p>
-<p> BODEGA GENARO CACASE: Algarrobo Grande Tannat 970 pesos </p>
-
-
-
-
-
- 
+  <script src="../accessibility.js" defer></script>
 </body>
-
 </html>

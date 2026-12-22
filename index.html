@@ -1,24 +1,76 @@
 <!DOCTYPE html>
-<html>
+<html lang="es" data-font-size="1">
 <head>
- <meta charset="UTF-8">
- <title>Cartas Accesibles</title>
- <meta name="language" content="es">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartas Accesibles</title>
+  <meta name="description" content="Directorio de cartas gastronómicas accesibles diseñadas para lectores de pantalla y navegación cómoda.">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("ca-contrast") === "high") {
+          document.documentElement.setAttribute("data-contrast", "high");
+        }
+        var size = parseInt(localStorage.getItem("ca-font-size"), 10);
+        if (size >= 1 && size <= 4) {
+          document.documentElement.setAttribute("data-font-size", String(size));
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
- <p>listado de quienes cuentan con el servicio </p>
- <ul style="list-style: none;">
-  <li><a href="kluppelberg/">KLUPPELBERG</a></li>
- </ul>
- <footer>
-<p> Cartas accesibles
-<br>
-María Pía Peña</p> 
-<p>
- <a href="https://wa.me/+5492915006353">contactate por Whatsapp</a>
-<br>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
-  <a href="mailto:mariapiapenafoissac@gmail.com">Contactate por email</a>
-</p> </footer>
+  <div class="page-shell">
+    <header class="site-header">
+      <h1 class="site-title">Cartas Accesibles</h1>
+      <p class="site-subtitle">Menús digitales pensados para que todas las personas puedan leerlos con comodidad, con lectores de pantalla o desde cualquier dispositivo.</p>
+
+      <section class="a11y-toolbar" aria-label="Opciones de accesibilidad">
+        <span class="a11y-toolbar__label" id="a11y-label">Accesibilidad:</span>
+
+        <div class="a11y-group" role="group" aria-label="Contraste visual">
+          <button type="button" class="a11y-btn" id="toggle-contrast" aria-pressed="false">Alto contraste</button>
+        </div>
+
+        <div class="a11y-group" role="group" aria-label="Tamaño de letra">
+          <button type="button" class="a11y-btn" id="font-decrease" aria-label="Disminuir tamaño de letra">A−</button>
+          <button type="button" class="a11y-btn" id="font-reset" aria-label="Restablecer tamaño de letra normal">A</button>
+          <button type="button" class="a11y-btn" id="font-increase" aria-label="Aumentar tamaño de letra">A+</button>
+          <span class="a11y-size-badge" id="font-size-label" aria-hidden="true">Tamaño: Normal (100%)</span>
+        </div>
+
+        <div id="a11y-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+      </section>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <section class="card" aria-labelledby="listado-titulo">
+        <h2 id="listado-titulo">Locales con carta accesible</h2>
+        <p>Listado de quienes cuentan con el servicio:</p>
+        <ul class="venue-list">
+          <li>
+            <a class="venue-link" href="kluppelberg/">
+              <span>KLUPPELBERG</span>
+              <span class="venue-link__meta" aria-hidden="true">Ver carta →</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-labelledby="contacto-titulo">
+      <h2 id="contacto-titulo">Contacto</h2>
+      <p>Cartas Accesibles — María Pía Peña</p>
+      <ul class="footer-links">
+        <li><a href="https://wa.me/+5492915006353">Contactate por WhatsApp</a></li>
+        <li><a href="mailto:mariapiapenafoissac@gmail.com">Contactate por email</a></li>
+      </ul>
+    </footer>
+  </div>
+
+  <script src="accessibility.js" defer></script>
 </body>
 </html>
